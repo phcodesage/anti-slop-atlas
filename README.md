@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Anti-Slop Atlas: a field guide for coding agents" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner.svg" alt="Anti-Slop Atlas: a field guide for coding agents" width="100%">
+  </picture>
 </p>
 
 <p align="center">
@@ -63,6 +66,10 @@ Paste this into `CLAUDE.md`, `AGENTS.md`, `.cursor/rules` or your skill of choic
 | Fade-up-on-scroll everywhere, 400ms ease-in | Animate one or two meaningful moments, fast, with springs |
 | "Unlock the power of…", "Seamless", "Revolutionize" | Say plainly what the product does |
 | Vanity visuals (3D globes, fake dashboards, orbs) | Show the real product, or nothing |
+| Grey `gray-400`/`gray-500` body text on white | Near-black body text that passes WCAG AA ([A11y MCP](https://github.com/priyankark/a11y-mcp) will tell you) |
+| A pill-shaped eyebrow above every heading | Let the heading lead. Use an eyebrow only when it carries real information |
+| A grid of icons in rounded squares, one per feature | Show real content: a screenshot, a number, a quote |
+| The same em-dash rhythm in every sentence of the copy | Vary sentence length. Use a period |
 
 ## Anti-slop skills
 
@@ -129,6 +136,26 @@ Skills whose whole job is to give the agent taste, or to catch and fix output th
 <td><a href="https://github.com/wwewtech/anti-slop-design"><b>anti-slop-design</b></a><br><sub>Strict rules: a 1-to-3 UX hierarchy, tactile micro-interactions, and a 7-axis quality check before any code is emitted.</sub></td>
 <td align="center" width="120"><img src="https://img.shields.io/github/stars/wwewtech/anti-slop-design?style=flat-square&logo=github&label=&color=1B1A17" alt="GitHub stars"></td>
 </tr>
+<tr>
+<td align="center" width="64"><img src="https://github.com/claudiusararu.png?size=64" width="32" height="32" alt="unslop-ui-skill logo"></td>
+<td><a href="https://github.com/claudiusararu/unslop-ui-skill"><b>unslop-ui-skill</b></a><br><sub>One plain-Markdown skill plus <code>TELLS.md</code>, a researched catalog of about 100 AI design tells in 9 categories, each with why it reads as generated and the fix. No install, no dependencies.</sub></td>
+<td align="center" width="120"><img src="https://img.shields.io/github/stars/claudiusararu/unslop-ui-skill?style=flat-square&logo=github&label=&color=1B1A17" alt="GitHub stars"></td>
+</tr>
+<tr>
+<td align="center" width="64"><img src="https://github.com/Studio-Groei.png?size=64" width="32" height="32" alt="anti-slop (Studio Groei) logo"></td>
+<td><a href="https://github.com/Studio-Groei/anti-slop"><b>anti-slop (Studio Groei)</b></a><br><sub>Refuses one-shots: the agent builds 5 strongly different aesthetic variants, drills into 3 sub-variants of the chosen one, then fine-tunes live with an in-browser Tweaks Bar. Ships 12 named aesthetic styles with their font, color and motion DNA.</sub></td>
+<td align="center" width="120"><img src="https://img.shields.io/github/stars/Studio-Groei/anti-slop?style=flat-square&logo=github&label=&color=1B1A17" alt="GitHub stars"></td>
+</tr>
+<tr>
+<td align="center" width="64"><img src="https://www.google.com/s2/favicons?domain=no-slop-ui.dev&sz=64" width="32" height="32" alt="no-slop-ui logo"></td>
+<td><a href="https://github.com/LeoStehlik/no-slop-ui"><b>no-slop-ui</b></a><br><sub>A review skill for dashboards, forms and tables. It starts from the user's main task, checks phone, tablet and desktop widths, flags clipped content, missing states and decoration that competes with the task, and ends with a PASS, REVISE or ESCALATE verdict.</sub></td>
+<td align="center" width="120"><img src="https://img.shields.io/github/stars/LeoStehlik/no-slop-ui?style=flat-square&logo=github&label=&color=1B1A17" alt="GitHub stars"></td>
+</tr>
+<tr>
+<td align="center" width="64"><img src="https://github.com/Vanszs.png?size=64" width="32" height="32" alt="AntiSlopUI logo"></td>
+<td><a href="https://github.com/Vanszs/AntiSlopUI"><b>AntiSlopUI</b></a><br><sub>A deterministic ban filter, a positive pattern library and a CSV-driven design-system generator in one skill. Its test: if you could swap the logo with a competitor's and nobody would notice, it's slop.</sub></td>
+<td align="center" width="120"><img src="https://img.shields.io/github/stars/Vanszs/AntiSlopUI?style=flat-square&logo=github&label=&color=1B1A17" alt="GitHub stars"></td>
+</tr>
 </table>
 
 ## Official vendor skills
@@ -171,6 +198,11 @@ From the teams that build the agents and platforms.
 <td><a href="https://github.com/google-labs-code/stitch-skills"><b>Google · Stitch skills</b></a><br><sub>Agent Skills (open standard) that pair with the Stitch MCP server for design-to-code.</sub></td>
 <td align="center" width="120"><img src="https://img.shields.io/github/stars/google-labs-code/stitch-skills?style=flat-square&logo=github&label=&color=1B1A17" alt="GitHub stars"></td>
 </tr>
+<tr>
+<td align="center" width="64"><img src="https://github.com/anthropics.png?size=64" width="32" height="32" alt="Anthropic · canvas-design & brand-guidelines logo"></td>
+<td><a href="https://github.com/anthropics/skills/tree/main/skills/canvas-design"><b>Anthropic · canvas-design & brand-guidelines</b></a><br><sub><code>canvas-design</code> writes a design philosophy first and then makes posters and visual art from it. <a href="https://github.com/anthropics/skills/tree/main/skills/brand-guidelines"><code>brand-guidelines</code></a> shows how to hand an agent a real brand's colors and type, so it uses those instead of defaults.</sub></td>
+<td align="center" width="120"><img src="https://img.shields.io/github/stars/anthropics/skills?style=flat-square&logo=github&label=&color=1B1A17" alt="GitHub stars"></td>
+</tr>
 </table>
 
 ## Craft, motion & UX-canon skills
@@ -207,6 +239,11 @@ Not anti-slop filters. These teach the agent the details that separate designed 
 <td align="center" width="64"><img src="https://github.com/wondelai.png?size=64" width="32" height="32" alt="Refactoring UI & friends (wondel.ai) logo"></td>
 <td><a href="https://github.com/wondelai/skills"><b>Refactoring UI & friends (wondel.ai)</b></a><br><sub>Book-based skills: <code>refactoring-ui</code>, <code>design-everyday-things</code>, <code>hooked-ux</code>, <code>lean-ux</code>, <code>ios-hig-design</code>.</sub></td>
 <td align="center" width="120"><img src="https://img.shields.io/github/stars/wondelai/skills?style=flat-square&logo=github&label=&color=1B1A17" alt="GitHub stars"></td>
+</tr>
+<tr>
+<td align="center" width="64"><img src="https://github.com/julianoczkowski.png?size=64" width="32" height="32" alt="Designer Skills logo"></td>
+<td><a href="https://github.com/julianoczkowski/designer-skills"><b>Designer Skills</b></a><br><sub>8 skills that walk the agent through a design process instead of letting it jump to output. Named directions such as Dieter Rams, Swiss, Ma, Brutalist and Editorial give it a real point of view, and decisions persist between sessions.</sub></td>
+<td align="center" width="120"><img src="https://img.shields.io/github/stars/julianoczkowski/designer-skills?style=flat-square&logo=github&label=&color=1B1A17" alt="GitHub stars"></td>
 </tr>
 </table>
 
@@ -246,6 +283,11 @@ Bigger skill collections whose design tools are worth installing on their own.
 <td align="center" width="64"><img src="https://github.com/wshobson.png?size=64" width="32" height="32" alt="wshobson/agents · ui-design logo"></td>
 <td><a href="https://github.com/wshobson/agents/tree/main/plugins/ui-design"><b>wshobson/agents · ui-design</b></a><br><sub>A plugin with <code>visual-design-foundations</code>, <code>interaction-design</code>, <code>design-system-patterns</code>, <code>responsive-design</code> and accessibility skills. Works in Claude Code, Codex, Cursor and more.</sub></td>
 <td align="center" width="120"><img src="https://img.shields.io/github/stars/wshobson/agents?style=flat-square&logo=github&label=&color=1B1A17" alt="GitHub stars"></td>
+</tr>
+<tr>
+<td align="center" width="64"><img src="https://github.com/OneRedOak.png?size=64" width="32" height="32" alt="Claude Code Workflows · design-review logo"></td>
+<td><a href="https://github.com/OneRedOak/claude-code-workflows/tree/main/design-review"><b>Claude Code Workflows · design-review</b></a><br><sub>A <code>/design-review</code> slash command and subagent that open the real UI through Playwright MCP and review a diff for hierarchy, responsiveness, WCAG AA and polish, against a design-principles file you keep in the repo.</sub></td>
+<td align="center" width="120"><img src="https://img.shields.io/github/stars/OneRedOak/claude-code-workflows?style=flat-square&logo=github&label=&color=1B1A17" alt="GitHub stars"></td>
 </tr>
 </table>
 
@@ -288,6 +330,11 @@ Agents fall back to slop when nobody has told them what the brand looks like. Th
 <td align="center" width="64"><img src="https://www.google.com/s2/favicons?domain=userinterface.wiki&sz=64" width="32" height="32" alt="userinterface.wiki logo"></td>
 <td><a href="https://github.com/raphaelsalaja/userinterface-wiki"><b>userinterface.wiki</b></a><br><sub>A living manual for better interfaces.</sub></td>
 <td align="center" width="120"><img src="https://img.shields.io/github/stars/raphaelsalaja/userinterface-wiki?style=flat-square&logo=github&label=&color=1B1A17" alt="GitHub stars"></td>
+</tr>
+<tr>
+<td align="center" width="64"><img src="https://github.com/sliday.png?size=64" width="32" height="32" alt="Google Fonts MCP & skill logo"></td>
+<td><a href="https://github.com/sliday/google-fonts-skill"><b>Google Fonts MCP & skill</b></a><br><sub>Searches 1,923 tagged Google Fonts by mood and use case, offers 73 proven pairings and 8 modular scales, and writes the result as CSS custom properties or a Tailwind config. The fix for Inter-everywhere.</sub></td>
+<td align="center" width="120"><img src="https://img.shields.io/github/stars/sliday/google-fonts-skill?style=flat-square&logo=github&label=&color=1B1A17" alt="GitHub stars"></td>
 </tr>
 </table>
 
@@ -346,6 +393,11 @@ Let the agent build from a real design, or draw one first, instead of guessing.
 <td><a href="https://github.com/webflow/mcp-server"><b>Webflow MCP</b></a><br><sub>Reads and updates site structure and CMS through the Webflow Data API.</sub></td>
 <td align="center" width="120"><img src="https://img.shields.io/github/stars/webflow/mcp-server?style=flat-square&logo=github&label=&color=1B1A17" alt="GitHub stars"></td>
 </tr>
+<tr>
+<td align="center" width="64"><img src="https://www.google.com/s2/favicons?domain=subframe.com&sz=64" width="32" height="32" alt="Subframe MCP logo"></td>
+<td><a href="https://docs.subframe.com/guides/mcp-server"><b>Subframe MCP</b></a><br><sub>Agents read and design pages and components on a Subframe canvas, edit the theme, screenshot and export, and capture pages from your running app, so the design and the code share one source. Free plan with one project.</sub></td>
+<td align="center" width="120"><sub><b>Hosted</b></sub></td>
+</tr>
 </table>
 
 ## MCP: references, motion & docs
@@ -367,6 +419,16 @@ Real-world references and correct docs, so the agent isn't working from the aver
 <td align="center" width="64"><img src="https://www.google.com/s2/favicons?domain=context7.com&sz=64" width="32" height="32" alt="Context7 logo"></td>
 <td><a href="https://github.com/upstash/context7"><b>Context7</b></a><br><sub>Version-correct docs for Tailwind, React and friends, which cuts down on hallucinated or outdated APIs.</sub></td>
 <td align="center" width="120"><img src="https://img.shields.io/github/stars/upstash/context7?style=flat-square&logo=github&label=&color=1B1A17" alt="GitHub stars"></td>
+</tr>
+<tr>
+<td align="center" width="64"><img src="https://www.google.com/s2/favicons?domain=refero.design&sz=64" width="32" height="32" alt="Refero skill & MCP logo"></td>
+<td><a href="https://github.com/referodesign/refero_skill"><b>Refero skill & MCP</b></a><br><sub>Makes research mandatory before implementation: the agent looks at curated styles, 150,000+ real app screens and 6,000+ user flows before it designs. The skill is open; live research needs a paid Refero plan.</sub></td>
+<td align="center" width="120"><img src="https://img.shields.io/github/stars/referodesign/refero_skill?style=flat-square&logo=github&label=&color=1B1A17" alt="GitHub stars"></td>
+</tr>
+<tr>
+<td align="center" width="64"><img src="https://www.google.com/s2/favicons?domain=lucide.dev&sz=64" width="32" height="32" alt="Lucide Icons MCP logo"></td>
+<td><a href="https://github.com/SeeYangZhi/lucide-icons-mcp"><b>Lucide Icons MCP</b></a><br><sub>Search and browse 1,500+ Lucide icons by name or category and get ready JSX, so the agent uses one consistent icon set instead of emoji.</sub></td>
+<td align="center" width="120"><img src="https://img.shields.io/github/stars/SeeYangZhi/lucide-icons-mcp?style=flat-square&logo=github&label=&color=1B1A17" alt="GitHub stars"></td>
 </tr>
 </table>
 
@@ -430,6 +492,26 @@ An agent that can't see its render can't tell that the render is slop. Close the
 <td><a href="https://github.com/BrowserMCP/mcp"><b>Browser MCP</b></a><br><sub>Controls your real, logged-in browser through an extension.</sub></td>
 <td align="center" width="120"><img src="https://img.shields.io/github/stars/BrowserMCP/mcp?style=flat-square&logo=github&label=&color=1B1A17" alt="GitHub stars"></td>
 </tr>
+<tr>
+<td align="center" width="64"><img src="https://www.google.com/s2/favicons?domain=deque.com&sz=64" width="32" height="32" alt="axe MCP Server logo"></td>
+<td><a href="https://github.com/dequelabs/axe-mcp-server-public"><b>axe MCP Server</b></a><br><sub>Deque's official server. <code>analyze</code> loads the page in a real browser and returns axe-core issues so the agent can fix and re-scan. The free plan runs unlimited scans with the standard rules; advanced rules and remediation need a paid plan.</sub></td>
+<td align="center" width="120"><img src="https://img.shields.io/github/stars/dequelabs/axe-mcp-server-public?style=flat-square&logo=github&label=&color=1B1A17" alt="GitHub stars"></td>
+</tr>
+<tr>
+<td align="center" width="64"><img src="https://github.com/priyankark.png?size=64" width="32" height="32" alt="A11y MCP logo"></td>
+<td><a href="https://github.com/priyankark/a11y-mcp"><b>A11y MCP</b></a><br><sub>Open-source axe-core audits of any URL, filterable by WCAG criteria and returned with the offending HTML, so the agent can fix low contrast and missing labels in a loop.</sub></td>
+<td align="center" width="120"><img src="https://img.shields.io/github/stars/priyankark/a11y-mcp?style=flat-square&logo=github&label=&color=1B1A17" alt="GitHub stars"></td>
+</tr>
+<tr>
+<td align="center" width="64"><img src="https://github.com/AccessLint.png?size=64" width="32" height="32" alt="AccessLint MCP logo"></td>
+<td><a href="https://github.com/AccessLint/accesslint/tree/main/mcp"><b>AccessLint MCP</b></a><br><sub>WCAG conformance checks as MCP tools (<code>npx -y @accesslint/mcp</code>). Catches the grey-on-white body text that slop loves.</sub></td>
+<td align="center" width="120"><img src="https://img.shields.io/github/stars/AccessLint/accesslint?style=flat-square&logo=github&label=&color=1B1A17" alt="GitHub stars"></td>
+</tr>
+<tr>
+<td align="center" width="64"><img src="https://www.google.com/s2/favicons?domain=developer.chrome.com&sz=64" width="32" height="32" alt="Lighthouse MCP logo"></td>
+<td><a href="https://github.com/priyankark/lighthouse-mcp"><b>Lighthouse MCP</b></a><br><sub>Runs Lighthouse audits with mobile or desktop emulation and network throttling, so the agent sees the layout shift and heavy hero images it shipped.</sub></td>
+<td align="center" width="120"><img src="https://img.shields.io/github/stars/priyankark/lighthouse-mcp?style=flat-square&logo=github&label=&color=1B1A17" alt="GitHub stars"></td>
+</tr>
 </table>
 
 ## Agent-native design tools
@@ -446,6 +528,11 @@ Open-source tools built around agents doing design.
 <td align="center" width="64"><img src="https://www.google.com/s2/favicons?domain=onlook.com&sz=64" width="32" height="32" alt="Onlook logo"></td>
 <td><a href="https://github.com/onlook-dev/onlook"><b>Onlook</b></a><br><sub>A visual editor for your real React app: design in the browser, and AI writes the code.</sub></td>
 <td align="center" width="120"><img src="https://img.shields.io/github/stars/onlook-dev/onlook?style=flat-square&logo=github&label=&color=1B1A17" alt="GitHub stars"></td>
+</tr>
+<tr>
+<td align="center" width="64"><img src="https://www.google.com/s2/favicons?domain=open-design.ai&sz=64" width="32" height="32" alt="OpenDesign logo"></td>
+<td><a href="https://github.com/nexu-io/open-design"><b>OpenDesign</b></a><br><sub>An Apache-2.0 design workspace your coding agent connects to over MCP (<code>od mcp install claude</code>). It starts from a brief and your design system, builds prototypes, slides and motion with live preview, and keeps team feedback in the same project.</sub></td>
+<td align="center" width="120"><img src="https://img.shields.io/github/stars/nexu-io/open-design?style=flat-square&logo=github&label=&color=1B1A17" alt="GitHub stars"></td>
 </tr>
 </table>
 
