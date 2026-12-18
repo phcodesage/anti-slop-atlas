@@ -317,6 +317,11 @@ Let the agent build from a real design, or draw one first, instead of guessing.
 <td align="center" width="120"><sub><b>Desktop app</b></sub></td>
 </tr>
 <tr>
+<td align="center" width="64"><img src="https://www.google.com/s2/favicons?domain=kite.new&sz=64" width="32" height="32" alt="Kite logo"></td>
+<td><a href="https://github.com/kitedotnew/kite-agent-plugins"><b>Kite (kite.new)</b></a><br><sub>Hosted design canvas your agents and your team share. Claude, ChatGPT, Cursor or Codex connect via remote MCP (<code>https://kite.new/api/mcp</code>) and draw real editable layers in the same file people edit live, then screenshot and revise instead of guessing; Figma copy and HTML/React/Tailwind export. Free plan, no desktop app.</sub></td>
+<td align="center" width="120"><sub><b>Hosted</b></sub></td>
+</tr>
+<tr>
 <td align="center" width="64"><img src="https://www.google.com/s2/favicons?domain=pen.dev&sz=64" width="32" height="32" alt="pen.dev (Pencil) MCP logo"></td>
 <td><a href="https://docs.pencil.dev/getting-started/ai-integration"><b>pen.dev (Pencil) MCP</b></a><br><sub>Agents design and read <code>.pen</code> files next to your code. See also <a href="https://github.com/Nisus74/pencil-skill">pencil-skill</a>.</sub></td>
 <td align="center" width="120"><sub><b>Local</b></sub></td>
