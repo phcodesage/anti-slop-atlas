@@ -398,6 +398,11 @@ Let the agent build from a real design, or draw one first, instead of guessing.
 <td><a href="https://docs.subframe.com/guides/mcp-server"><b>Subframe MCP</b></a><br><sub>Agents read and design pages and components on a Subframe canvas, edit the theme, screenshot and export, and capture pages from your running app, so the design and the code share one source. Free plan with one project.</sub></td>
 <td align="center" width="120"><sub><b>Hosted</b></sub></td>
 </tr>
+<tr>
+<td align="center" width="64"><img src="https://github.com/jangtrinh.png?size=64" width="32" height="32" alt="DESIGN:OS Studio logo"></td>
+<td><a href="https://github.com/jangtrinh/design-os-studio"><b>DESIGN:OS Studio</b></a><br><sub>A free, local MCP server that lets an agent read and edit a .fig file, then lint its own result, so it works from the actual design instead of guessing at layout and styles.</sub></td>
+<td align="center" width="120"><img src="https://img.shields.io/github/stars/jangtrinh/design-os-studio?style=flat-square&logo=github&label=&color=1B1A17" alt="GitHub stars"></td>
+</tr>
 </table>
 
 ## MCP: references, motion & docs
